@@ -1,0 +1,20 @@
+{
+  "name": "ai_shorthand_tool",
+  "package": "ai-shorthand-tool",
+  "version": "1.0.0",
+  "title": "مكتبة ai_shorthand_tool — مكتبة ai_shorthand للغة APL للغة APL",
+  "description": "مكتبة ai_shorthand للغة APL. كلمات عربية للغة APL تلف حزمة ai_shorthand.",
+  "entry": "ai_shorthand_tool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai-shorthand-tool"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_shorthand_tool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_shorthand_tool"
+}
